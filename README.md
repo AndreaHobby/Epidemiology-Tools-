@@ -5,6 +5,7 @@ Please contribute to this list by pull request or leave me a comment.
 
 ## Table of Contents
 - [Epidemiology](#epidemiology)
+- [Web Tools](#web-tools) 
 - [Python](#python)
 - [R](#r)
 - [Stata](#stata)
@@ -29,10 +30,21 @@ Please contribute to this list by pull request or leave me a comment.
 #### Epidemiology Review Website
 - [Epi Tutorial](http://activepi.herokuapp.com/courses/active-epi-course)
 
+## Web Tools
+
+#### Epidemiology Calculators
+- [Wepisia](https://wepisia.vercel.app/) a complete 
+architectural rewrite of OpenEpi in React/TypeScript. 19 biostatistics modules (OpenEpi-validated),  multi-region epidemic simulation (SIR/SEIR/SEIRD), interactive geospatial mapping, in-browser R IDE via WebAssembly, PubMed explorer. Supports French, English, Mooré, Wolof, Swahili, Haoussa.
+
+
 ## Python
+
 
 #### Survival Analysis with Python
 - [Scikit Survival](https://github.com/sebp/scikit-survival)
+
+#### Epidemiology & Biostatistics
+- [Episia](https://github.com/Xcept-Health/episia) Open-source Python library for epidemiological surveillance, modeling (SIR/SEIR/SEIRD), biostatistics and automated reporting. Built for resource-limited settings in Africa.
 
 ## R
 
