@@ -98,6 +98,9 @@ Please contribute to this list by pull request or leave me a comment.
 ####
 - [SEER API](https://seer.cancer.gov/registrars/api/)
 
+#### Surveillance Maps
+- [Hantascan](https://hantascan.com) - Live global hantavirus map showing reported cases, deaths, country totals, and outbreak locations.
+
 ## Datasets
 
 ####
